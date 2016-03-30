@@ -5,4 +5,4 @@ Below are tables of results for each script version. Please contact me if you ha
 Environment | vfat | ext4 | hfsplus | ntfs | xfs | btrfs | Notes
 ------------|------|------|---------|------|-----|-------|------
 Ubuntu trusty with e2fsprogs v1.42.9 | FAIL | N/A | N/A | N/A | N/A | N/A | Known issue with filefrag [here](http://git.kernel.org/cgit/fs/ext2/e2fsprogs.git/commit/?id=01824c9bbcd2c1037085213f6cd7d591f78db9c5) first fixed in v1.42.12
-Ubuntu trusty with e2fsprogs v1.42.12 (from vivid) | FAIL | PASS | PASS | PASS | PASS | ERROR |
+Ubuntu trusty with e2fsprogs v1.42.12 (from vivid) | FAIL | PASS | PASS | PASS | PASS | ERROR | btrfs mkfs causes exception with: `Error: error checking /dev/loop3p1 mount status`, returncode=1
