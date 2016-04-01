@@ -9,3 +9,4 @@ Ubuntu trusty kernels v3.16.0 & v4.1.20 with e2fsprogs v1.42.12 (from vivid) | *
 Ubuntu trusty kernels v3.16.0 & v4.1.20 & v4.4.0 with e2fsprogs v1.43-WIP (15Mar2016) | PASS | PASS | PASS | PASS | PASS | ERROR |
 Ubuntu trusty & e2fsprogs v1.42.13 | **FAIL** | PASS | PASS | PASS | PASS | ERROR |
 Ubuntu trusty & e2fsprogs tag v1.43 (v1.42.13 17May2015) | **FAIL** | PASS | PASS | PASS | PASS | ERROR |
+Ubuntu trusty & e2fsprogs v1.43-WIP-2012-09-22 | N/A | N/A | N/A | N/A | N/A | N/A | filefrag API different
