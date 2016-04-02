@@ -1,6 +1,11 @@
 ##Welcome to the testfilefrag wiki!
 Below are tables of results for each script version. Please contact me if you have any testing results or feedback.
 
+##How to tell if your version of filefrag will work?
+1. Run `man filefrag`
+2. Scroll down to the bottom
+3. If it displays `1.43-WIP` and a date after 2012, it should work
+
 ####Results v1.1.0
 Environment | vfat | ext4 | hfsplus | ntfs | xfs | btrfs | Notes
 ------------|------|------|---------|------|-----|-------|------
@@ -10,3 +15,4 @@ Ubuntu trusty kernels v3.16.0 & v4.1.20 & v4.4.0 with e2fsprogs **v1.43-WIP** (1
 Ubuntu trusty & e2fsprogs **v1.42.13** | **FAIL** | PASS | PASS | PASS | PASS | ERROR |
 Ubuntu trusty & e2fsprogs tag **v1.43** (v1.42.13 17May2015) | **FAIL** | PASS | PASS | PASS | PASS | ERROR |
 Ubuntu trusty & e2fsprogs **v1.43-WIP-2012-09-22** | N/A | N/A | N/A | N/A | N/A | N/A | filefrag API different
+Ubuntu trusty & e2fsprogs **v1.43-WIP-2015-05-18** | PASS | PASS | PASS | PASS | PASS | ERROR |
